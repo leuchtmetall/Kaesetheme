@@ -1,0 +1,43 @@
+// This file contains the changes to the base theme.
+// Copying the "theme_overrides" to settings.json while using the base theme
+// yields the same result as useing this theme.
+{
+  "theme_overrides": {
+    "JetBrains Dark": {
+      "syntax": {
+        "tag": {
+          "color": "#e8a866"
+        },
+        "attribute": {
+          "color": "#db9"
+        },
+        "string.special.symbol": {
+          "color": "#6d9cbe"
+        },
+        "variable": {
+          "color": "#bbc"
+        },
+        "variable.special.instance": {
+          "color": "#9597d7"
+        },
+        "comment": {
+          "background_color": "#7a7e851a"
+        },
+        "function": {
+          "color": "#fd27"
+        },
+        "function.method.definition": {
+          "color": "#fe17",
+          "background_color": "#363629"
+        },
+        "type": {
+          "color": "#4ec9b0"
+        },
+        "type.super": {
+          "color": "#4ec9b0",
+          "font_style": "italic"
+        }
+      }
+    }
+  }
+}
