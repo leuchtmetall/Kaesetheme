@@ -1,6 +1,6 @@
-// This file contains the changes to the base theme.
-// Copying the "theme_overrides" to settings.json while using the base theme
-// yields the same result as useing this theme.
+// This file contains only the changes to the base theme.
+// Copying the "theme_overrides" to Zed's settings (settings.json) while using the base theme
+// yields the same result as using this theme.
 {
   "theme_overrides": {
     "JetBrains Dark": {
